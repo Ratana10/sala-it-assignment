@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Product Grid</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .product-grid {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 20px;
+    }
+
+    .product-card {
+      background: rgb(232, 229, 229);
+      padding: 15px;
+      text-align: center;
+      border-radius: 12px;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .price {
+      color: rgb(221, 76, 14);
+      font-weight: bold;
+    }
+
+    /* ✅ Laptop view */
+    @media (max-width: 1200px) {
+      .product-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    /* ✅ Tablet view */
+    @media (max-width: 992px) {
+      .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    /* ✅ Mobile view */
+    @media (max-width: 768px) {
+      .product-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    /* ✅ Small mobile view (extra small devices) បើប្រើ (min-width: 320px) and (max-width: 480px). មានន័យថា “អនុវត្តស្ទាយនេះសម្រាប់អេក្រង់ដែលធំជាង 320px ប៉ុន្តែតូចជាង 480px” — គឺជាទូរស័ព្ទតូចៗ។ */
+@media (max-width: 767px) {
+  .product-grid {
+    grid-template-columns: 1fr; /* only one column */
+    gap: 10px;
+  }
+
+  .product-card img {
+    width: 100%;
+    height: auto;
+  }
+
+  h1 {
+    font-size: 18px;
+  }
+}
+  </style>
+</head>
+<body>
+  <h1>Responsive Product Grid Example</h1>
+  <div class="product-grid">
+    <div class="product-card">
+      <img src="https://d2v5dzhdg4zhx3.cloudfront.net/web-assets/images/storypages/primary/ProductShowcasesampleimages/JPEG/Product+Showcase-1.jpg" alt="">
+      <h4>Product 1</h4>
+      <p class="price">$25.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://d2v5dzhdg4zhx3.cloudfront.net/web-assets/images/storypages/primary/ProductShowcasesampleimages/JPEG/Product+Showcase-1.jpg" alt="">
+      <h4>Product 2</h4>
+      <p class="price">$30.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://d2v5dzhdg4zhx3.cloudfront.net/web-assets/images/storypages/primary/ProductShowcasesampleimages/JPEG/Product+Showcase-1.jpg" alt="">
+      <h4>Product 3</h4>
+      <p class="price">$28.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://d2v5dzhdg4zhx3.cloudfront.net/web-assets/images/storypages/primary/ProductShowcasesampleimages/JPEG/Product+Showcase-1.jpg" alt="">
+      <h4>Product 4</h4>
+      <p class="price">$22.00</p>
+    </div>
+    <div class="product-card">
+      <img src="https://d2v5dzhdg4zhx3.cloudfront.net/web-assets/images/storypages/primary/ProductShowcasesampleimages/JPEG/Product+Showcase-1.jpg" alt="">
+      <h4>Product 4</h4>
+      <p class="price">$22.00</p>
+    </div>
+  </div>
+</body>
+</html>
